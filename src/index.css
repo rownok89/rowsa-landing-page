@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+:root {
+  --theme-primary: #059669;
+  --theme-primary-hover: #047857;
+  --theme-dark: #022c22;
+  --theme-accent: #d97706;
+  --theme-accent-hover: #b45309;
+  --theme-light: #f0fdf4;
+}
+
+.bg-theme-primary {
+  background-color: var(--theme-primary) !important;
+}
+
+.bg-theme-primary-hover:hover {
+  background-color: var(--theme-primary-hover) !important;
+}
+
+.bg-theme-dark {
+  background-color: var(--theme-dark) !important;
+}
+
+.bg-theme-accent {
+  background-color: var(--theme-accent) !important;
+}
+
+.bg-theme-accent-hover:hover {
+  background-color: var(--theme-accent-hover) !important;
+}
+
+.bg-theme-light {
+  background-color: var(--theme-light) !important;
+}
+
+.text-theme-primary {
+  color: var(--theme-primary) !important;
+}
+
+.text-theme-accent {
+  color: var(--theme-accent) !important;
+}
+
+.border-theme-primary {
+  border-color: var(--theme-primary) !important;
+}
+
+.border-theme-accent {
+  border-color: var(--theme-accent) !important;
+}
+
+.ring-theme-primary {
+  --tw-ring-color: var(--theme-primary) !important;
+}

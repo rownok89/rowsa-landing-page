@@ -1,0 +1,6 @@
+{
+  "name": "Rowsa Organic Shop",
+  "description": "Organic beauty products landing page and admin management system for Rowsa Organic Shop in Bangladesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
